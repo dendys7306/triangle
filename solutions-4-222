@@ -1,0 +1,19 @@
+Enter amount of fields for one edge: Enter index of start position [nnn]: 
+Amount of all play fields and possible moves: 
+
+ 1. 114 1 -> 
+ 2. 123 1 ->  132123114 
+ 3. 132 1 ->  141132123 
+ 4. 141 1 -> 
+ 5. 213 1 ->  114213312 
+ 6. 222 1 ->  132222312  123222321  231222213 
+ 7. 231 1 ->  141231321 
+ 8. 312 1 ->  213312411 
+ 9. 321 1 ->  231321411 
+10. 411 1 -> 
+Summary of possible moves:
+ 1. 132123114 	 2. 141132123 	 3. 114213312 	 4. 132222312 	 5. 123222321 	 6. 231222213 	 7. 141231321 	 8. 213312411 	 9. 231321411 	
+Amount of possible moves: 9
+
+Amount of found solutions is 0.
+Amount of total forward move levels is 1.

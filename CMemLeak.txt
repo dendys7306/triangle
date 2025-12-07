@@ -1,0 +1,40 @@
+
+Final Report
+MLK: 0x55c1079ee280 48 bytes allocated troj.c: 336
+MLK: 0x55c1079ee5b0 48 bytes allocated troj.c: 396
+MLK: 0x55c1079ee630 48 bytes allocated troj.c: 396
+MLK: 0x55c1079ee6b0 48 bytes allocated troj.c: 396
+MLK: 0x55c1079ee730 48 bytes allocated troj.c: 396
+MLK: 0x55c1079ee7b0 48 bytes allocated troj.c: 380
+MLK: 0x55c1079ee830 48 bytes allocated troj.c: 364
+MLK: 0x55c1079ee8b0 48 bytes allocated troj.c: 380
+MLK: 0x55c1079ee930 48 bytes allocated troj.c: 396
+MLK: 0x55c1079ee9b0 48 bytes allocated troj.c: 364
+MLK: 0x55c1079eea30 48 bytes allocated troj.c: 380
+MLK: 0x55c1079eeab0 48 bytes allocated troj.c: 396
+MLK: 0x55c1079eeb30 48 bytes allocated troj.c: 364
+MLK: 0x55c1079eebb0 48 bytes allocated troj.c: 380
+MLK: 0x55c1079eec30 48 bytes allocated troj.c: 396
+MLK: 0x55c1079eecb0 48 bytes allocated troj.c: 364
+MLK: 0x55c1079eed30 48 bytes allocated troj.c: 380
+MLK: 0x55c1079eedb0 48 bytes allocated troj.c: 364
+MLK: 0x55c1079eee30 48 bytes allocated troj.c: 380
+MLK: 0x55c1079eeeb0 48 bytes allocated troj.c: 396
+MLK: 0x55c1079eef30 48 bytes allocated troj.c: 364
+MLK: 0x55c1079eefb0 48 bytes allocated troj.c: 380
+MLK: 0x55c1079ef030 48 bytes allocated troj.c: 396
+MLK: 0x55c1079ef0b0 48 bytes allocated troj.c: 364
+MLK: 0x55c1079ef130 48 bytes allocated troj.c: 380
+MLK: 0x55c1079ef1b0 48 bytes allocated troj.c: 364
+MLK: 0x55c1079ef230 48 bytes allocated troj.c: 380
+MLK: 0x55c1079ef2b0 48 bytes allocated troj.c: 396
+MLK: 0x55c1079ef330 48 bytes allocated troj.c: 364
+MLK: 0x55c1079ef3b0 48 bytes allocated troj.c: 380
+MLK: 0x55c1079ef430 48 bytes allocated troj.c: 364
+MLK: 0x55c1079ef4b0 48 bytes allocated troj.c: 423
+IMW: 0x55c1079ef4b0 allocated troj.c: 423
+MLK: 0x55c1079ef530 64 bytes allocated troj.c: 484
+Total allocations    : 120944841
+Max memory allocation: 8768 (8K)
+Total leak           : 1600
+
